@@ -2,7 +2,7 @@ package jcolonia.daw2025.graficasmvc;
 
 /**
  * Representa una tarjeta gráfica individual con sus especificaciones.
- * @author Unai Fernández López
+ * @author Unai Fernández López desde el Juan de colonia.
  */
 public class TarjetaGrafica {
     private String fabricante, serie;
